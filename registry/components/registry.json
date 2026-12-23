@@ -2,6 +2,20 @@
   "$schema": "https://ui.shadcn.com/schema/registry.json",
   "items": [
     {
+      "name": "embossed-button",
+      "type": "registry:component",
+      "title": "Embossed Button",
+      "description": "A raised button with inset highlights and a pressed state.",
+      "dependencies": ["tailwind-merge"],
+      "files": [
+        {
+          "path": "embossed-button/embossed-button.tsx",
+          "type": "registry:component",
+          "target": "@components/embossed-button.tsx"
+        }
+      ]
+    },
+    {
       "name": "dust-text",
       "type": "registry:component",
       "title": "Dust Text",
@@ -11,6 +25,20 @@
           "path": "dust-text/dust-text.tsx",
           "type": "registry:component",
           "target": "@components/dust-text.tsx"
+        }
+      ]
+    },
+    {
+      "name": "dotted-card",
+      "type": "registry:component",
+      "title": "Dotted Card",
+      "description": "A dark card filled with percent, zero, cross and plus glyphs whose shades drift across the surface.",
+      "dependencies": ["tailwind-merge"],
+      "files": [
+        {
+          "path": "dotted-card/dotted-card.tsx",
+          "type": "registry:component",
+          "target": "@components/dotted-card.tsx"
         }
       ]
     }
